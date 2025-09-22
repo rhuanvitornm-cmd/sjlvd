@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sua Landing Page</title>
+    <style>
+        /* Estilos básicos e reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            color: #ffffff;
+            text-align: center;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: #000; /* Fundo preto caso o vídeo não carregue */
+            padding: 20px;
+        }
+        
+        /* Estilo para o vídeo de fundo */
+        #video-background {
+            position: fixed;
+            right: 0;
+            bottom: 0;
+            min-width: 100%; 
+            min-height: 100%;
+            width: auto;
+            height: auto;
+            z-index: -100;
+            background-size: cover;
+            filter: blur(8px) brightness(60%); /* Efeito de desfoque e escurecimento */
+        }
+        
+        .container {
+            position: relative;
+            background: rgba(0, 0, 0, 0.5); /* Fundo semi-transparente */
+            padding: 40px 30px;
+            border-radius: 15px;
+            max-width: 500px;
+            width: 90%;
+            backdrop-filter: blur(8px); /* Efeito de desfoque */
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            box-shadow: 0 4px 30px rgba(0, 0, 0, 0.3);
+        }
+
+        /* Estilo para o vídeo de destaque */
+        .attention-video {
+            width: 100%;
+            max-width: 250px; /* Mantém o tamanho do vídeo */
+            border-radius: 10px;
+            margin-bottom: 25px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+            border: 2px solid #ff4500;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            line-height: 1.2;
+        }
+
+        p {
+            font-size: 1.2rem;
+            margin-bottom: 30px;
+            font-weight: 300;
+        }
+
+        .button-group {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .main-button {
+            padding: 15px 25px;
+            font-size: 1.1rem;
+            font-weight: bold;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            width: 100%;
+            text-decoration: none;
+            color: white;
+            transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+        }
+
+        .main-button {
+            background: linear-gradient(45deg, #4682b4, #4682b4);
+        }
+
+        .main-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 10px rgba(0, 0, 0, 0.3);
+        }
+
+        /* Media Queries para dispositivos menores */
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2rem;
+            }
+            p {
+                font-size: 1rem;
+            }
+            .attention-video {
+                max-width: 200px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <video autoplay muted loop playsinline id="video-background">
+        <source src="video.mp4" type="video/mp4">
+        Seu navegador não suporta vídeos HTML5.
+    </video>
+
+    <div class="container">
+        <video autoplay muted loop playsinline class="attention-video">
+            <source src="video.mp4" type="video/mp4">
+            Seu navegador não suporta o vídeo de destaque.
+        </video>
+
+        <h1>ESTÁ SOZINHO?</h1>
+        <p>Está preparado para ver conteúdos exclusivos e privados?</p>
+
+        <div class="button-group">
+            <a href="pagina2.html" class="main-button">Estou preparado</a>
+        </div>
+    </div>
+
+</body>
+</html>
